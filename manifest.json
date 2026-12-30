@@ -20,46 +20,6 @@
         "Ajustes de balanceamento nos combos elementais e esquiva perfeita.",
         "Melhorias de desempenho e redução no tempo de carregamento."
       ]
-    },
-    {
-      "id": "luminaria-eco",
-      "title": "Luminária: Eco das Ruínas",
-      "tagline": "Plataforma indie atmosférico sobre luz, som e memória",
-      "description": "Guie uma pequena centelha através de templos submersos, resolvendo quebra-cabeças musicais e despertando guardiões esquecidos em uma jornada curta e envolvente.",
-      "latestVersion": "0.9.5",
-      "accentColor": "#38BDF8",
-      "iconUrl": "",
-      "bannerUrl": "",
-      "downloadUrl": "https://example.com/builds/luminaria-v0.9.5-win64.zip",
-      "executableRelativePath": "Luminaria.exe",
-      "storeUrl": "",
-      "storeLabel": "",
-      "sizeText": "185 MB",
-      "patchNotes": [
-        "Adicionado suporte completo a controles Xbox e DualSense.",
-        "Correção de colisão na câmara do terceiro guardião.",
-        "Novo modo Speedrun com cronômetro integrado."
-      ]
-    },
-    {
-      "id": "sombra-de-valeria",
-      "title": "Sombra de Valéria",
-      "tagline": "Aventura tática sombria em turnos por terras amaldiçoadas",
-      "description": "Lidere uma companhia de mercenários por cidades em ruínas, gerencie recursos escassos e tome decisões permanentes que moldam o destino do reino de Valéria.",
-      "latestVersion": "2.1.0",
-      "accentColor": "#A855F7",
-      "iconUrl": "",
-      "bannerUrl": "",
-      "downloadUrl": "",
-      "executableRelativePath": "",
-      "storeUrl": "https://store.steampowered.com/app/480",
-      "storeLabel": "Comprar na Steam",
-      "sizeText": "6,8 GB",
-      "patchNotes": [
-        "Edição Definitiva disponível com a expansão Maré de Cinzas.",
-        "Nova classe jogável: Inquisidor do Crepúsculo.",
-        "Suporte oficial a conquistas e salvamento em nuvem na loja."
-      ]
     }
   ]
 }
