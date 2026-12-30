@@ -6,19 +6,18 @@
                       "title":  "Aetheris: Crônicas do Abismo",
                       "tagline":  "RPG de ação sci-fi em mundo aberto com combate elemental",
                       "description":  "Explore cidadelas flutuantes, domine artefatos ancestrais e forme esquadrões táticos para conter a ruptura dimensional que ameaça o arquipélago de Aetheris.",
-                      "latestVersion":  "0.0.4",
+                      "latestVersion":  "0.0.5",
                       "accentColor":  "#F5B942",
                       "iconUrl":  "",
                       "bannerUrl":  "",
-                      "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.4/V0.zip",
+                      "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.5/V0.zip",
                       "executableRelativePath":  "Fabricas PJ.exe",
                       "storeUrl":  "steam://store/480",
                       "storeLabel":  "Abrir página na Steam",
                       "sizeText":  "46 MB",
                       "patchNotes":  [
                                          "Teste 1",
-                                         "Teste 2",
-                                         "Teste 3"
+                                         "Teste 2"
                                      ]
                   }
               ]
