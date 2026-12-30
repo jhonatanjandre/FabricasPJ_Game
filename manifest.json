@@ -1,25 +1,25 @@
 {
-  "catalogVersion": "1.0.0",
-  "games": [
-    {
-      "id": "aetheris-cronicas",
-      "title": "Aetheris: Crônicas do Abismo",
-      "tagline": "RPG de ação sci-fi em mundo aberto com combate elemental",
-      "description": "Explore cidadelas flutuantes, domine artefatos ancestrais e forme esquadrões táticos para conter a ruptura dimensional que ameaça o arquipélago de Aetheris.",
-      "latestVersion": "0.0.4",
-      "accentColor": "#F5B942",
-      "iconUrl": "",
-      "bannerUrl": "",
-      "downloadUrl": "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/latest/download/V0.zip",
-      "executableRelativePath": "Fabricas PJ.exe",
-      "storeUrl": "steam://store/480",
-      "storeLabel": "Abrir página na Steam",
-      "sizeText": "2,4 GB",
-      "patchNotes": [
-        "Nova região desbloqueada: Observatório de Solis.",
-        "Ajustes de balanceamento nos combos elementais e esquiva perfeita.",
-        "Melhorias de desempenho e redução no tempo de carregamento."
-      ]
-    }
-  ]
+    "catalogVersion":  "1.0.0",
+    "games":  [
+                  {
+                      "id":  "aetheris-cronicas",
+                      "title":  "Aetheris: Crônicas do Abismo",
+                      "tagline":  "RPG de ação sci-fi em mundo aberto com combate elemental",
+                      "description":  "Explore cidadelas flutuantes, domine artefatos ancestrais e forme esquadrões táticos para conter a ruptura dimensional que ameaça o arquipélago de Aetheris.",
+                      "latestVersion":  "0.0.4",
+                      "accentColor":  "#F5B942",
+                      "iconUrl":  "",
+                      "bannerUrl":  "",
+                      "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.4/V0.zip",
+                      "executableRelativePath":  "Fabricas PJ.exe",
+                      "storeUrl":  "steam://store/480",
+                      "storeLabel":  "Abrir página na Steam",
+                      "sizeText":  "46 MB",
+                      "patchNotes":  [
+                                         "Teste 1",
+                                         "Teste 2",
+                                         "Teste 3"
+                                     ]
+                  }
+              ]
 }
