@@ -2,10 +2,10 @@
     "catalogVersion":  "1.0.0",
     "games":  [
                   {
-                      "id":  "aetheris-cronicas",
-                      "title":  "Aetheris: Crônicas do Abismo",
-                      "tagline":  "RPG de ação sci-fi em mundo aberto com combate elemental",
-                      "description":  "Explore cidadelas flutuantes, domine artefatos ancestrais e forme esquadrões táticos para conter a ruptura dimensional que ameaça o arquipélago de Aetheris.",
+                      "id":  "Fabricas_PJ",
+                      "title":  "Fabricas PJ",
+                      "tagline":  "RPG",
+                      "description":  "Explore o mundo.",
                       "latestVersion":  "0.0.5",
                       "accentColor":  "#F5B942",
                       "iconUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/icon.png"
