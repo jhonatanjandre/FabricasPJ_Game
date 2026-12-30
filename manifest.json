@@ -8,8 +8,8 @@
                       "description":  "Explore cidadelas flutuantes, domine artefatos ancestrais e forme esquadrões táticos para conter a ruptura dimensional que ameaça o arquipélago de Aetheris.",
                       "latestVersion":  "0.0.5",
                       "accentColor":  "#F5B942",
-                      "iconUrl":  "",
-                      "bannerUrl":  "",
+                      "iconUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/icon.png"
+                      "bannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner.jpg",
                       "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.5/V0.zip",
                       "executableRelativePath":  "Fabricas PJ.exe",
                       "storeUrl":  "steam://store/480",
