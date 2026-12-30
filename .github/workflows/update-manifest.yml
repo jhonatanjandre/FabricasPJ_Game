@@ -1,6 +1,7 @@
 name: Atualizar manifest.json na Release
 
 on:
+  workflow_dispatch:
   release:
     types: [published, edited]
 
@@ -9,7 +10,7 @@ permissions:
 
 jobs:
   update-manifest:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     steps:
       - name: Baixar branch principal
         uses: actions/checkout@v4
