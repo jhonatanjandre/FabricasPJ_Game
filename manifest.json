@@ -6,18 +6,17 @@
                       "title":  "Fabricas PJ",
                       "tagline":  "RPG",
                       "description":  "Explore o mundo.",
-                      "latestVersion":  "0.0.6",
+                      "latestVersion":  "0.0.7",
                       "accentColor":  "#F5B942",
                       "iconUrl":  "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/icon.png",
                       "bannerUrl":  "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner.jpg",
-                      "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.6/V0.zip",
+                      "downloadUrl":  "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.7/V0.zip",
                       "executableRelativePath":  "Fabricas PJ.exe",
                       "storeUrl":  "steam://store/480",
                       "storeLabel":  "Abrir página na Steam",
-                      "sizeText":  "46 MB",
+                      "sizeText":  "52 MB",
                       "patchNotes":  [
-                                         "Banner",
-                                         "Icone"
+                                         "Melhorias de estabilidade e integração"
                                      ]
                   }
               ]
