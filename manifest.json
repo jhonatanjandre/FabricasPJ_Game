@@ -10,6 +10,7 @@
       "accentColor": "#F5B942",
       "iconUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/icon.png",
       "bannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner.jpg",
+      "pausedBannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner_pausado.jpg",
       "coverUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/cover.jpg",
       "logoUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/logo.png",
       "videoUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/bg_loop.mp4",
