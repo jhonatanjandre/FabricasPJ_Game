@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "catalogVersion": "1.0.0",
   "games": [
     {
@@ -34,3 +35,40 @@
     }
   ]
 }
+=======
+    "catalogVersion": "1.0.0",
+    "games": [
+        {
+            "id": "Fabricas_PJ",
+            "title": "Fabricas PJ",
+            "tagline": "RPG",
+            "description": "Explore o mundo.",
+            "latestVersion": "0.0.7",
+            "accentColor": "#F5B942",
+            "iconUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/icon.png",
+            "bannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner.jpg",
+            "pausedBannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/banner_pausado.jpg",
+            "coverUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/cover.jpg",
+            "logoUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/logo.png",
+            "videoUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/bg_loop.mp4",
+            "newsBannerUrl": "https://raw.githubusercontent.com/jhonatanjandre/FabricasPJ_Game/main/assets/news_banner.jpg",
+            "downloadUrl": "https://github.com/jhonatanjandre/FabricasPJ_Game/releases/download/v0.0.7/V0.zip",
+            "executableRelativePath": "Fabricas PJ.exe",
+            "storeUrl": "steam://store/480",
+            "storeLabel": "Abrir página na Steam",
+            "sizeText": "52 MB",
+            "patchNotes": [
+                "Melhorias de estabilidade e integração"
+            ],
+            "news": [
+                {
+                    "title": "Migração para Unity 6.7 LTS e Iluminação SCGI",
+                    "date": "28/12",
+                    "category": "Notícias",
+                    "url": ""
+                }
+            ]
+        }
+    ]
+}
+>>>>>>> 7e8e4ca (Atualiza manifest e midias do launcher)
